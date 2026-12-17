@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<title>KU Strangers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span>KHULNA<br>UNIVERSITY</span></div>
+<div class="app">
+  <header>
+    <b class="brand">∞ KUStrangers</b>
+    <span class="online"><i></i><span id="online">0</span> online</span>
+    <button id="privacyBtn" class="ghost">Privacy</button>
+  </header>
+
+  <section id="entry" class="panel">
+    <h1>Anonymous KU adda</h1>
+    <p>Select U r Gender:</p>
+    <div class="grid two" id="genders">
+      <button data-v="male">Male</button><button data-v="female">Female</button>
+    </div>
+    <p>Hall:</p>
+    <div class="grid" id="halls">
+      <button data-v="KHAJA">KHAJA</button><button data-v="KHABA">KHABA</button><button data-v="BIRU">BIRU</button>
+      <button data-v="OPORAJITA">OPORAJITA</button><button data-v="BIJOY 24">BIJOY 24</button>
+    </div>
+    <label><input type="checkbox" id="adult"> As a human being I always respect others ,never harass anyone .Take this platform as a fun fact.</label>
+    <button id="start" class="primary" disabled>Start chat</button>
+    <small>Student-run project.</small>
+  </section>
+
+  <section id="chat" hidden>
+    <div class="bar">
+      <div class="who"><b>Anonymous KU Student</b><small id="status">Searching...</small></div>
+      <button id="green" class="flag g" title="Green flag">⚑</button>
+      <button id="red" class="flag r" title="Red flag / report">⚑</button>
+      <button id="end">End Chat</button>
+      <button id="next" class="primary">Find New</button>
+    </div>
+    <div id="log" aria-live="polite"></div>
+    <form id="form">
+      <input id="text" maxlength="500" placeholder="Say hi..." autocomplete="off">
+      <button class="primary">Send</button>
+    </form>
+  </section>
+</div>
+
+<dialog id="privacy">
+  <h3>Privacy</h3>
+  <p>Never share u r secret ,Never be serious,click red flag if u being harassed by anyone.</p>
+  <p>End to end encription ,u r info never be saved.It's fully safe </p>
+  <form method="dialog"><button class="primary">OK</button></form>
+</dialog>
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
