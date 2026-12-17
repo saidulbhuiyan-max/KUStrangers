@@ -1,0 +1,35 @@
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{font-family:system-ui,sans-serif;background:#0b0f1a;color:#e8edf5;height:100dvh;overflow:hidden}
+.bg{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none}
+.bg>*{grid-area:1/1;filter:blur(5px);opacity:.13}
+.bg span{font-size:13vmin;font-weight:800;text-align:center}
+.app{position:relative;max-width:720px;height:100%;margin:auto;display:flex;flex-direction:column}
+header,.bar{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid #1f2a3d}
+.brand{background:#009688;padding:8px 12px;border-radius:10px}
+.online{color:#9aa7bb;flex:1}
+.online i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#10b981;margin-right:6px}
+button{font:inherit;color:inherit;background:#111a2b;border:1px solid #2b3952;border-radius:10px;padding:9px 12px;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+.primary,button.selected{background:#009688;border-color:#009688;color:#fff}
+.ghost{background:none;border:0}
+.panel{padding:20px;display:flex;flex-direction:column;gap:12px;overflow:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.two{grid-template-columns:1fr 1fr}
+small{color:#9aa7bb}
+#chat{flex:1;min-height:0;display:flex;flex-direction:column}
+.who{flex:1;min-width:0;display:flex;flex-direction:column}
+.flag{font-size:18px;padding:6px 10px}
+.g{color:#22c55e}.r{color:#ef4444}
+#log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
+.msg{max-width:78%;padding:9px 13px;border-radius:14px;background:#1a2438;align-self:flex-start;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.mine{align-self:flex-end;background:#00796b}
+.sys{align-self:center;color:#9aa7bb;text-align:center;font-size:14px}
+#form{display:flex;gap:8px;padding:10px}
+#text{flex:1;min-width:0;font:inherit;color:inherit;background:#111a2b;border:1px solid #2b3952;border-radius:10px;padding:10px}
+dialog{margin:auto;max-width:340px;padding:20px;border-radius:14px;border:1px solid #2b3952;background:#111a2b;color:inherit}
+dialog p{margin:10px 0;line-height:1.5}
+@media(max-width:480px){.bar{flex-wrap:wrap}.who{flex-basis:100%}#end,#next{flex:1}}
+#log{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body.hidden-chat #log{filter:blur(14px)}
+@media print{body{display:none}}
